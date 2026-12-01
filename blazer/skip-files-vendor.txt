@@ -288,7 +288,7 @@ etc/permissions/android.hardware.camera.raw.xml
 etc/permissions/android.hardware.context_hub.xml
 etc/permissions/android.hardware.device_unique_attestation.xml
 etc/permissions/android.hardware.fingerprint.xml
-etc/permissions/android.hardware.hardware_keystore_V5.xml
+etc/permissions/android.hardware.hardware_keystore.xml
 etc/permissions/android.hardware.keystore.app_attest_key.xml
 etc/permissions/android.hardware.nfc.ese.xml
 etc/permissions/android.hardware.nfc.hce.xml
@@ -370,7 +370,7 @@ lib64/android.hardware.boot@1.0.so
 lib64/android.hardware.boot@1.1.so
 lib64/android.hardware.common-V2-ndk.so
 lib64/android.hardware.common.fmq-V1-ndk.so
-lib64/android.hardware.drm-V2-ndk.so
+lib64/android.hardware.drm-V3-ndk.so
 lib64/android.hardware.drm.common-V1-ndk.so
 lib64/android.hardware.gatekeeper-V1-ndk.so
 lib64/android.hardware.health-V4-ndk.so
@@ -383,6 +383,7 @@ lib64/android.hardware.radio@1.1.so
 lib64/android.hardware.secure_element-V1-ndk.so
 lib64/android.hardware.secure_element.thales.libse.so
 lib64/android.hardware.security.keymint-V1-ndk.so
+lib64/android.hardware.security.keymint-V6-ndk.so
 lib64/android.hardware.security.secureclock-V1-ndk.so
 lib64/android.hardware.sensors-V3-ndk.so
 lib64/android.hardware.sensors@1.0.so
@@ -396,8 +397,8 @@ lib64/android.hardware.thermal@2.0.so
 lib64/android.hardware.usb.gadget-V1-ndk.so
 lib64/android.hardware.usb.gadget@1.0.so
 lib64/android.hardware.wifi.common-V2-ndk.so
-lib64/android.hardware.wifi.hostapd-V3-ndk.so
-lib64/android.hardware.wifi.supplicant-V5-ndk.so
+lib64/android.hardware.wifi.hostapd-V4-ndk.so
+lib64/android.hardware.wifi.supplicant-V6-ndk.so
 lib64/android.hidl.memory@1.0.so
 lib64/android.system.keystore2-V1-ndk.so
 lib64/android.system.suspend-V1-ndk.so
@@ -509,7 +510,7 @@ lib/modules
 # or manually added as build targets in device-lineage.mk
 
 # AIDL audio
-etc/aidl/hfp/hfp_codec_capabilities.xml
+etc/aidl/hfp/hfp_default_codec_capabilities.xml
 etc/aidl/le_audio/aidl_audio_set_configurations.bfbs
 etc/aidl/le_audio/aidl_audio_set_scenarios.bfbs
 etc/aidl/le_audio/aidl_default_audio_set_configurations.json
@@ -725,7 +726,7 @@ lib64/android.hardware.usb.gadget-V2-ndk.so
 lib64/android.hardware.vibrator-V3-ndk.so
 lib64/android.hardware.weaver-V3-ndk.so
 lib64/com.google.hardware.pixel.display-V15-ndk.so
-lib64/com.google.hardware.pixel.display-V23-ndk.so
+lib64/com.google.hardware.pixel.display-V24-ndk.so
 lib64/hardware.google.ril_ext-V1-ndk.so
 lib64/pixel-power-ext-V2-ndk.so
 
@@ -743,11 +744,6 @@ framework/oat/arm64/com.google.android.camera.experimental2025.odex
 framework/oat/arm64/com.google.android.camera.experimental2025.vdex
 
 # Rust
-bin/dump/dump_modem
-bin/fwtp_tool
-bin/gpuflag
-bin/hw/vendor.google.mte_launcher
-bin/pixelmd
 lib64/libaconfig_storage_file.dylib.so
 lib64/libaconfig_storage_protos.dylib.so
 lib64/libaconfig_storage_read_api.dylib.so
